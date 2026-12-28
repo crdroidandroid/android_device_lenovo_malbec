@@ -1,28 +1,26 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
-     Local manifest for malbec (Lenovo TB390FU) on crDroid 13 (Android 17).
-
+     Local manifest for malbec (Lenovo TB390FU, ROW) on crDroid 13 (Android 17).
      device, kernel and vendor are all confirmed to have `17.0`.
-     MindTheGapps branch mapping:
-         baklava     = Android 16 (LineageOS 23.x)   NOT for crDroid 13
-         cinnamonbun = Android 17 (LineageOS 24)     correct for crDroid 13
+
+
+     Device tree and kernel are maintained in the official crDroid organization.
+     Vendor blobs are currently hosted in malbec-dev.
 -->
 <manifest>
     <remote name="malbec-dev" fetch="https://github.com/malbec-dev" />
-
     <project path="device/lenovo/malbec"
-             name="android_device_lenovo_malbec"
-             remote="malbec-dev"
+             name="crdroidandroid/android_device_lenovo_malbec"
+             remote="crdroid"
              revision="17.0" />
 
     <project path="device/lenovo/malbec-kernel"
-             name="android_device_lenovo_malbec-kernel"
-             remote="malbec-dev"
+             name="crdroidandroid/android_kernel_lenovo_malbec"
+             remote="crdroid"
              revision="17.0" />
 
     <project path="vendor/lenovo/malbec"
              name="proprietary_vendor_lenovo_malbec"
              remote="malbec-dev"
              revision="17.0" />
-
 </manifest>
